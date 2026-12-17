@@ -32,9 +32,16 @@ def load_models():
 
     cnn = tf.keras.models.load_model(cnn_path)
 
+    custom_objects = {
+        "preprocess_input":
+            tf.keras.applications.mobilenet_v2.preprocess_input
+    }
+
     mobilenet = tf.keras.models.load_model(
         mobilenet_path,
-        safe_mode=False
+        custom_objects=custom_objects,
+        safe_mode=False,
+        compile=False
     )
 
     return cnn, mobilenet
@@ -116,10 +123,12 @@ if uploaded_file is not None:
 
             st.success("Klasifikasi berhasil!")
             st.markdown(f"### {predicted_class}")
+
             st.metric(
                 "Tingkat Kepercayaan",
                 f"{confidence:.2f}%"
             )
+
             st.progress(confidence / 100)
 
             if predicted_class == "Organic":
