@@ -27,7 +27,7 @@ def load_models():
 
     mobilenet_path = hf_hub_download(
         repo_id=REPO_ID,
-        filename="mobilenetv2_model.keras"
+        filename="mobilenetv2_finetuned.keras"
     )
 
     cnn = tf.keras.models.load_model(cnn_path)
