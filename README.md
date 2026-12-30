@@ -76,11 +76,17 @@ https://wasteai-uap-nhssbbs9lonpd6znzjmeek.streamlit.app/
 
 Users can upload a waste image and receive a predicted waste category with its confidence score.
 
-## 8. Application Screenshot
+## 8. Application Screenshots
 
 ### WasteAI Dashboard
 
 ![WasteAI Dashboard](wasteai_dashboard.png)
+
+### WasteAI Classification
+
+![WasteAI Classification](wasteai_classification.png)
+
+The classification screenshot shows an example prediction of Organic with a confidence score of 100%. This is an example result for one uploaded image, not the overall model accuracy.
 
 ## 9. Model Repository
 
