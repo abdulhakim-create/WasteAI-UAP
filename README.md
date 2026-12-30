@@ -2,42 +2,54 @@
 
 ### Deep Learning-Based Waste Classification Using Digital Images
 
-WasteAI is a web-based waste classification application that uses Deep Learning to classify waste images into three categories: Non-Recyclable, Organic, and Recyclable.
+WasteAI is a deep learning-based application designed to classify waste images into three categories: Non-Recyclable, Organic, and Recyclable. The application uses CNN and MobileNetV2 models to predict the category of waste from uploaded images.
 
-## 1. Project Description
+## 1. Project Overview
 
-WasteAI is developed as a Machine Learning final project (UAP). The application uses image classification to help identify waste categories through uploaded images.
+WasteAI aims to help users identify waste categories through image classification and support better waste sorting practices.
 
-## 2. Project Objectives
+The application provides:
+- Waste image classification.
+- Prediction confidence scores.
+- Comparison between deep learning models.
+- An interactive dashboard.
 
-- Develop an image-based waste classification system.
-- Implement and compare CNN and MobileNetV2 models.
-- Build a web application for waste image classification.
-- Evaluate model performance using accuracy and F1-score.
+## 2. Waste Categories
+
+| Code | Category | Description |
+|---|---|---|
+| N | Non-Recyclable | Waste that cannot be easily recycled. |
+| O | Organic | Biodegradable waste, such as food scraps and leaves. |
+| R | Recyclable | Waste that can be recycled, such as plastic, paper, and glass. |
 
 ## 3. Dataset
 
-Dataset: [Waste Classification Data v2](https://www.kaggle.com/datasets/sapal6/waste-classification-data-v2)
+The dataset is organized into three folders:
 
-The dataset contains three classes:
+- TRAIN
+- VALIDATION
+- TESTING
 
-| Label | Class |
-|---|---|
-| N | Non-Recyclable |
-| O | Organic |
-| R | Recyclable |
+Dataset distribution:
 
-Total dataset images: 25,474.
+| Category | Training | Validation | Testing |
+|---|---:|---:|---:|
+| Non-Recyclable | 2,278 | 569 | 394 |
+| Organic | 10,052 | 2,513 | 1,401 |
+| Recyclable | 5,722 | 1,430 | 1,112 |
+| **Total** | **18,052** | **4,512** | **2,907** |
 
 ## 4. Deep Learning Models
 
-Three model configurations were evaluated:
+Three models were evaluated in this project:
 
-- **CNN (Convolutional Neural Network):** Used as the baseline classification model.
-- **MobileNetV2:** Used as a transfer learning model with a pretrained base.
-- **MobileNetV2 Fine-Tuned:** Further trained by unfreezing selected layers to adapt the model to waste images.
+1. **CNN** – A Convolutional Neural Network used as the baseline model.
+2. **MobileNetV2** – A transfer learning model using a pre-trained MobileNetV2 architecture.
+3. **MobileNetV2 Fine-Tuned** – MobileNetV2 further trained by fine-tuning selected layers to improve classification performance.
 
 ## 5. Model Evaluation Results
+
+The evaluation results are:
 
 | Model | Test Accuracy |
 |---|---:|
@@ -45,36 +57,27 @@ Three model configurations were evaluated:
 | MobileNetV2 | 78.16% |
 | MobileNetV2 Fine-Tuned | **81.84%** |
 
-### F1-Score Comparison
+MobileNetV2 Fine-Tuned achieved the highest test accuracy among the three evaluated models.
 
-| Model | Weighted F1-Score | Macro F1-Score |
-|---|---:|---:|
-| CNN | 0.68 | 0.59 |
-| MobileNetV2 | 0.77 | 0.73 |
-| MobileNetV2 Fine-Tuned | **0.81** | **0.78** |
+## 6. Application Features
 
-MobileNetV2 Fine-Tuned achieved the best performance among the evaluated models.
+- Interactive dashboard.
+- Upload an image for waste classification.
+- Display predicted waste category.
+- Display prediction confidence.
+- Compare model performance.
+- Information about the WasteAI project.
 
-## 6. Technologies Used
+## 7. Technologies Used
 
 - Python
 - TensorFlow / Keras
 - CNN
 - MobileNetV2
-- Google Colab
-- Kaggle Notebook
 - Streamlit
+- NumPy
+- Pillow
 - Hugging Face
-- GitHub
-
-## 7. Web Application
-
-The WasteAI application is deployed using Streamlit.
-
-**Live Demo:**  
-https://wasteai-uap-nhssbbs9lonpd6znzjmeek.streamlit.app/
-
-Users can upload a waste image and receive a predicted waste category with its confidence score.
 
 ## 8. Application Screenshots
 
@@ -86,42 +89,30 @@ Users can upload a waste image and receive a predicted waste category with its c
 
 ![WasteAI Classification](wasteai_classification.png)
 
-The classification screenshot shows an example prediction of Organic with a confidence score of 100%. This is an example result for one uploaded image, not the overall model accuracy.
+The screenshot above shows an example prediction of Organic with a confidence score of 100%. This is an individual prediction result, not the overall model accuracy.
+
+### Model Accuracy Comparison
+
+![WasteAI Model Comparison](wasteai_model_comparison.png)
+
+The graph compares the test accuracy of CNN, MobileNetV2, and MobileNetV2 Fine-Tuned.
 
 ## 9. Model Repository
 
-The trained models are stored on Hugging Face.
+The trained models are available on Hugging Face:
 
 [WasteAI Models - Hugging Face](https://huggingface.co/HakimAbdul27/wasteai-models)
 
-## 10. How to Run Locally
+## 10. Live Application
 
-Clone this repository:
+Try the WasteAI application:
 
-```bash
-git clone https://github.com/abdulhakim-create/WasteAI-UAP.git
-```
+[WasteAI - Streamlit App](https://wasteai-uap-nhssbbs9lonpd6znzjmeek.streamlit.app/)
 
-Open the project folder:
+## 11. Conclusion
 
-```bash
-cd WasteAI-UAP
-```
+Based on the evaluation results, MobileNetV2 Fine-Tuned achieved the best performance with 81.84% test accuracy. The model is used in the WasteAI application to classify waste images into Non-Recyclable, Organic, and Recyclable categories.
 
-Install dependencies:
+---
 
-```bash
-pip install -r requirements.txt
-```
-
-Run the application:
-
-```bash
-streamlit run app.py
-```
-
-## 11. Project Conclusion
-
-WasteAI demonstrates the use of Deep Learning for image-based waste classification. Based on the evaluation results, MobileNetV2 Fine-Tuned achieved the highest test accuracy of 81.84%.
-
-The application can assist users in identifying waste categories, although predictions may still contain classification errors.
+**WasteAI-UAP – Deep Learning-Based Waste Classification Using Digital Images**
