@@ -31,10 +31,11 @@ Total dataset images: 25,474.
 
 ## 4. Deep Learning Models
 
-Two main architectures were implemented:
+Three model configurations were evaluated:
 
 - **CNN (Convolutional Neural Network):** Used as the baseline classification model.
-- **MobileNetV2:** Used as a transfer learning model and further improved through fine-tuning.
+- **MobileNetV2:** Used as a transfer learning model with a pretrained base.
+- **MobileNetV2 Fine-Tuned:** Further trained by unfreezing selected layers to adapt the model to waste images.
 
 ## 5. Model Evaluation Results
 
@@ -79,7 +80,7 @@ Users can upload a waste image and receive a predicted waste category with its c
 
 ### WasteAI Dashboard
 
-![WasteAI Dashboard](images/wasteai_dashboard.png)
+![WasteAI Dashboard](wasteai_dashboard.png)
 
 ## 9. Model Repository
 
