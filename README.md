@@ -75,13 +75,19 @@ https://wasteai-uap-nhssbbs9lonpd6znzjmeek.streamlit.app/
 
 Users can upload a waste image and receive a predicted waste category with its confidence score.
 
-## 8. Model Repository
+## 8. Application Screenshot
+
+### WasteAI Dashboard
+
+![WasteAI Dashboard](images/wasteai_dashboard.png)
+
+## 9. Model Repository
 
 The trained models are stored on Hugging Face.
 
 [WasteAI Models - Hugging Face](https://huggingface.co/HakimAbdul27/wasteai-models)
 
-## 9. How to Run Locally
+## 10. How to Run Locally
 
 Clone this repository:
 
@@ -107,7 +113,7 @@ Run the application:
 streamlit run app.py
 ```
 
-## 10. Project Conclusion
+## 11. Project Conclusion
 
 WasteAI demonstrates the use of Deep Learning for image-based waste classification. Based on the evaluation results, MobileNetV2 Fine-Tuned achieved the highest test accuracy of 81.84%.
 
